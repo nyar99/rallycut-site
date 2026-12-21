@@ -3,87 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RallyCut — Tennis video editor for Mac and Windows</title>
-<meta name="description" content="Cut the time between points, review every rally and export a scored tennis match. RallyCut processes your video on your computer.">
+<title>RallyCut — Free tennis video editor for Mac and Windows</title>
+<meta name="description" content="Cut the time between tennis points, review each rally and add a scoreboard. Free, open-source software for Mac and Windows. Your video stays on your computer.">
 <link rel="icon" href="mark.svg">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f6f7ef;color:#102e29;font-family:system-ui,sans-serif}
-header,main,footer{width:min(90%,1140px);margin:auto}
-header,footer,.brand{display:flex;align-items:center;justify-content:space-between;gap:10px}
-header{padding:25px 0;border-bottom:1px solid #c7d4cb}
-.brand{font-size:26px;font-weight:800;letter-spacing:-1.4px}
-a{color:inherit;text-underline-offset:4px}
-header a{font-size:14px;font-weight:600}
-.hero{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:5%;padding:clamp(48px,7vw,96px) 0}
-small,.status{font:700 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.2px}
-small{color:#266957}
-h1{font-size:clamp(48px,6.2vw,84px);line-height:.99;letter-spacing:-.071em;margin:22px 0 24px}
-h1 em{color:#13745d;font-weight:650}
-p{line-height:1.6;color:#435d54;margin:0}
-.hero p{max-width:440px;font-size:18px}
-.status{display:inline-flex;align-items:center;gap:10px;background:#102e29;color:white;border-radius:8px;padding:16px 19px;margin:29px 0 10px}
-.status:before{content:'';width:9px;height:9px;background:#d1fa48;border-radius:50%}
-.note,footer{font-size:14px;color:#50665a}
-svg{width:100%;display:block;border-radius:20px}
-section{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;border-top:1px solid #c7d4cb;padding:38px 0 56px}
-h2{font-size:22px;letter-spacing:-.75px;margin:10px 0}
-footer{border-top:1px solid #c7d4cb;padding:24px 0 42px;flex-wrap:wrap}
-@media(max-width:760px){.hero,section{grid-template-columns:1fr;gap:32px}.hero{padding:42px 0}h1{font-size:clamp(44px,11.8vw,72px)}.hero p{font-size:17px}.brand{font-size:23px}header{padding:18px 0}}
+body{max-width:960px;margin:0 auto;padding:0 24px 36px;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#202622}
+a{color:#075d49;text-underline-offset:3px}
+a:hover{color:#000}
+a:focus-visible{outline:2px solid #075d49;outline-offset:4px}
+header,nav,h1,footer{display:flex;align-items:center;gap:20px}
+header,footer{justify-content:space-between;padding:20px 0;border-bottom:1px solid #d9dedb}
+nav,footer,.note,figcaption{font-size:14px}
+h1{font-size:26px;line-height:1.2;margin:0;gap:8px;letter-spacing:-1px}
+.intro{font-size:18px;max-width:740px;margin:25px 0 19px}
+.downloads{display:flex;flex-wrap:wrap;gap:8px 24px}
+.downloads a{font-weight:600}
+.note,figcaption{color:#505c55}
+.note{margin:9px 0 0}
+figure{margin:24px 0}
+figure img{display:block;width:100%;height:auto;box-sizing:border-box;border:1px solid #cbd3ce}
+figcaption{margin-top:7px}
+h2{font-size:20px;margin:28px 0 8px}
+ol{padding-left:22px;margin:0 0 32px}
+li{padding:3px 0}
+footer{border-top:1px solid #d9dedb;border-bottom:none;flex-wrap:wrap}
+@media(max-width:640px){body{padding:0 16px 15px}nav{gap:12px}header{gap:8px}h1{font-size:23px}.intro{font-size:17px}.downloads{flex-direction:column}footer{gap:10px}}
 </style>
 </head>
 <body>
-<header><div class="brand"><img src="mark.svg" width="38" height="38" alt="">RallyCut</div><a href="#steps">How it works ↓</a></header>
+<header>
+<h1><img width="30" height="30" src="mark.svg" alt="">RallyCut</h1>
+<nav><a href="#install">Install</a><a href="https://github.com/nyar99/rallycut-desktop">GitHub</a></nav>
+</header>
 <main>
-<div class="hero">
-<div>
-<small>Tennis video editor</small>
-<h1>Keep the rallies.<br><em>Cut the wait.</em></h1>
-<p>Turn a full match into a point-by-point replay. RallyCut finds the action, lets you adjust each clip and adds your score to the video.</p>
-<div class="status">Free download coming soon</div>
-<div class="note">Mac &amp; Windows · No account or upload required</div>
+<p class="intro">RallyCut is a free tennis video editor. It cuts the time between points, lets you adjust each rally and adds an optional scoreboard to your MP4. Your video stays on your computer.</p>
+<div class="downloads">
+<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.1.0/RallyCut-macOS-arm64.zip">Download for Mac (Apple silicon)</a>
+<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.1.0/RallyCut-macOS-x86_64.zip">Mac (Intel)</a>
+<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.1.0/RallyCut-Windows-x64.zip">Windows (x64)</a>
 </div>
-<svg viewBox="0 0 560 480" role="img" aria-label="Illustration of a tennis court with a score overlay and a timeline of selected rallies">
-<defs>
-<linearGradient id="bg" x2=".95" y2="1"><stop stop-color="#21836d"/><stop offset="1" stop-color="#09473d"/></linearGradient>
-<pattern id="net" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H6V6" fill="none" stroke="#082d28"/></pattern>
-</defs>
-<path fill="url(#bg)" d="M0 0H560V480H0Z"/>
-<g transform="rotate(-24 280 200)">
-<g fill="none" stroke="#c2e8ce" stroke-width="3">
-<path fill="#196e62" d="M125 -136H435V536H125Z"/>
-<path d="M163 -136V536M397 -136V536M163 27H397M163 373H397M280 27V373"/>
-</g>
-<path d="M104 200H456V218H104Z" fill="url(#net)"/>
-<path d="M104 199H456" stroke="white" stroke-width="4"/>
-<path d="M0 125 560 325V500L0 240Z" fill="#042b28" opacity=".18"/>
-<path d="M138 420 Q142 247 335 113" fill="none" stroke="#d6fb53" stroke-width="3" stroke-dasharray="8 7"/>
-<ellipse cx="341" cy="138" rx="12" ry="7" fill="#10392f" opacity=".55"/>
-<circle cx="335" cy="113" r="13" fill="#daff4e"/>
-<path d="M324 119 Q339 116 330 101M340 125Q331 110 347 108" stroke="white" stroke-width="2" fill="none"/>
-</g>
-<g font-family="system-ui,sans-serif" font-size="15" font-weight="700">
-<rect x="24" y="24" width="180" height="68" rx="5" fill="#0b2625"/>
-<path fill="#d1fa48" d="M158 24H204V92H158Z"/>
-<path d="M24 58H204" stroke="#537365"/>
-<g fill="white"><text x="38" y="46">ALEX</text><text x="38" y="80">SAM</text><text x="130" y="46">4</text><text x="130" y="80">3</text></g>
-<circle cx="103" cy="41" r="4" fill="#d1fa48"/>
-<text x="171" y="46">40</text><text x="171" y="80">30</text>
-</g>
-<rect x="20" y="371" width="520" height="89" rx="12" fill="#082622"/>
-<g fill="#f1f6ef" font-family="monospace" font-size="14"><text x="40" y="399">RALLY 03</text><text x="473" y="399">00:18</text></g>
-<rect x="40" y="412" width="480" height="29" rx="4" fill="#23433e"/>
-<path stroke="#5c9782" stroke-width="24" d="M44 427h50m31 0h74m161 0h35m56 0h64"/>
-<rect x="222" y="413" width="112" height="27" rx="3" fill="#d1fa48"/>
-<path d="M286 404v43" stroke="white" stroke-width="3"/><path d="M280 402h12l-6 8Z" fill="white"/>
-</svg>
-</div>
-<section id="steps" aria-label="How it works">
-<article><small>01 / Record</small><h2>Frame the whole court</h2><p>Set up a steady camera behind the baseline for a singles match. Open the recording on your computer.</p></article>
-<article><small>02 / Review</small><h2>Check each point</h2><p>RallyCut uses player movement and impact sounds to suggest cuts. Extend a clip or restore a skipped serve, then pick the winner.</p></article>
-<article><small>03 / Export</small><h2>Share the replay</h2><p>Add player names and a scoreboard or keep the picture clean. Save the rallies together as one MP4.</p></article>
-</section>
+<p class="note">Version 0.1.0 · Unsigned preview builds · ZIP files · <a href="https://github.com/nyar99/rallycut-desktop/releases/tag/v0.1.0">Release notes and checksums</a></p>
+<figure>
+<a href="editor.png"><img src="editor.png" width="1320" height="1008" alt="RallyCut editor showing video with pose tracking, a queue of tennis points, score controls and the export timeline"></a>
+<figcaption>Review a point, extend either end of the clip, then select the winner to move on. <a href="editor.png">Full-size screenshot</a></figcaption>
+</figure>
+<h2 id="install">Getting started</h2>
+<ol>
+<li>Choose your download for macOS 13 or later, or Windows 10 or 11. On a Mac, check About This Mac for the chip or processor.</li>
+<li>Extract the ZIP. Open RallyCut.app on Mac or RallyCut.exe inside the RallyCut folder on Windows. These builds lack a verified publisher signature. If your system blocks the app, see the <a href="https://github.com/nyar99/rallycut-desktop#run-from-source">source instructions</a>.</li>
+<li>Allow a minute for the first launch to download FFmpeg. Choose your recording and the editor will open in your browser. For best results, use singles footage filmed from a fixed position behind the baseline.</li>
+<li>Review the suggested cuts and check for missed serves under Skipped. Export saves the MP4 and a list of cuts beside the original video.</li>
+</ol>
 </main>
-<footer><span>RallyCut · Your footage stays on your computer.</span><a href="https://github.com/nyar99/rallycut-site/issues">Give feedback ↗</a></footer>
+<footer><a href="https://github.com/nyar99/rallycut-desktop/blob/main/LICENSE">GNU AGPL 3.0</a><a href="https://github.com/nyar99/rallycut-desktop/issues">Report a problem</a></footer>
 </body>
 </html>
