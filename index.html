@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RallyCut — Free tennis video editor for Mac and Windows</title>
-<meta name="description" content="Cut the time between tennis points, review each rally and add a scoreboard. Free, open-source software for Mac and Windows. Your video stays on your computer.">
+<meta name="description" content="Cut the time between tennis points, review each rally and add a scoreboard and estimated shot speeds. Free, open-source software for Mac and Windows. Your video stays on your computer.">
 <link rel="icon" href="mark.svg">
 <style>
 body{max-width:960px;margin:0 auto;padding:0 24px 36px;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#202622}
@@ -36,13 +36,13 @@ footer{border-top:1px solid #d9dedb;border-bottom:none;flex-wrap:wrap}
 <nav><a href="#install">Install</a><a href="https://github.com/nyar99/rallycut-desktop">GitHub</a></nav>
 </header>
 <main>
-<p class="intro">RallyCut is a free tennis video editor. It cuts the time between points, lets you adjust each rally and adds an optional scoreboard to your MP4. Your video stays on your computer.</p>
+<p class="intro">RallyCut is a free tennis video editor. Cut the time between points, review each rally and export an MP4 with a scoreboard and estimated shot speeds. Your video stays on your computer.</p>
 <div class="downloads">
-<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.1.0/RallyCut-macOS-arm64.zip">Download for Mac (Apple silicon)</a>
-<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.1.0/RallyCut-macOS-x86_64.zip">Mac (Intel)</a>
-<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.1.0/RallyCut-Windows-x64.zip">Windows (x64)</a>
+<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.2.0/RallyCut-macOS-arm64.zip">Download for Mac (Apple silicon)</a>
+<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.2.0/RallyCut-macOS-x86_64.zip">Mac (Intel)</a>
+<a href="https://github.com/nyar99/rallycut-desktop/releases/download/v0.2.0/RallyCut-Windows-x64.zip">Windows (x64)</a>
 </div>
-<p class="note">Version 0.1.0 · Unsigned preview builds · ZIP files · <a href="https://github.com/nyar99/rallycut-desktop/releases/tag/v0.1.0">Release notes and checksums</a></p>
+<p class="note">Version 0.2.0 · Unsigned preview builds · ZIP files · <a href="https://github.com/nyar99/rallycut-desktop/releases/tag/v0.2.0">Release notes and checksums</a></p>
 <figure>
 <a href="editor.png"><img src="editor.png" width="1320" height="1008" alt="RallyCut editor showing video with pose tracking, a queue of tennis points, score controls and the export timeline"></a>
 <figcaption>Review a point, extend either end of the clip, then select the winner to move on. <a href="editor.png">Full-size screenshot</a></figcaption>
@@ -52,7 +52,8 @@ footer{border-top:1px solid #d9dedb;border-bottom:none;flex-wrap:wrap}
 <li>Choose your download for macOS 13 or later, or Windows 10 or 11. On a Mac, check About This Mac for the chip or processor.</li>
 <li>Extract the ZIP. Open RallyCut.app on Mac or RallyCut.exe inside the RallyCut folder on Windows. These builds lack a verified publisher signature. If your system blocks the app, see the <a href="https://github.com/nyar99/rallycut-desktop#run-from-source">source instructions</a>.</li>
 <li>Allow a minute for the first launch to download FFmpeg. Choose your recording and the editor will open in your browser. For best results, use singles footage filmed from a fixed position behind the baseline.</li>
-<li>Review the suggested cuts and check for missed serves under Skipped. Export saves the MP4 and a list of cuts beside the original video.</li>
+<li>Review the suggested cuts and check for missed serves under Skipped.</li>
+<li>For shot speeds, choose <strong>Scan clip</strong> or <strong>Scan all</strong> before exporting. Speeds are experimental and some shots may have no estimate. Export saves the MP4 and a list of cuts beside the original video.</li>
 </ol>
 </main>
 <footer><a href="https://github.com/nyar99/rallycut-desktop/blob/main/LICENSE">GNU AGPL 3.0</a><a href="https://github.com/nyar99/rallycut-desktop/issues">Report a problem</a></footer>
